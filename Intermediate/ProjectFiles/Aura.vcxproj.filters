@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Aura.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Aura.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\AuraEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGameplayTags.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Aura">
+      <UniqueIdentifier>{171ED4C2-8F97-3FFE-B0B6-01D55C378E24}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Aura\Aura.Build.cs">
+      <Filter>Source\Aura</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Aura\Aura.cpp">
+      <Filter>Source\Aura</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Aura.h">
+      <Filter>Source\Aura</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\AuraLogChannels.cpp">
+      <Filter>Source\Aura</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\AuraLogChannels.h">
+      <Filter>Source\Aura</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private">
+      <UniqueIdentifier>{614644D7-6FA7-303B-9CB5-F9579003D315}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AuraAbilityTypes.cpp">
+      <Filter>Source\Aura\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AuraAssetManager.cpp">
+      <Filter>Source\Aura\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AuraGameplayTags.cpp">
+      <Filter>Source\Aura\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem">
+      <UniqueIdentifier>{E12B047D-3563-3B0F-A31F-6CA534A3F38C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\AuraAbilitySystemComponent.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\AuraAbilitySystemGlobals.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\AuraAbilitySystemLibrary.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\AuraAttributeSet.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\TargetDataUnderMouse.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\Ability">
+      <UniqueIdentifier>{265AFCA0-06A2-3676-98FB-0B2092624BC3}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\ArcaneShards.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraBeamSpell.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraDamageGameplayAbility.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraFireBlast.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraFireBolt.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraGameplayAbility.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraMeleeAttack.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraPassiveAbility.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraProjectileSpell.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\AuraSummonAbility.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Ability\Electrocute.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\AsyncTasks">
+      <UniqueIdentifier>{4E9C6F90-A9F5-3329-BF1D-14A4C764C92B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\AsyncTasks\WaitCooldownChange.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\AsyncTasks</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\Data">
+      <UniqueIdentifier>{1DE59CCC-C5AD-3B72-B94D-B45AD4BE9D00}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Data\AbilityInfo.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Data\AttributeInfo.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Data\CharacterClassInfo.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Data\LevelUpInfo.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Data\LootTiers.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\Debuff">
+      <UniqueIdentifier>{5ABCDF10-9809-3B4A-9EBD-B8A0032E3576}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Debuff\DebuffNiagaraSystemComponent.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Debuff</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\ExecCalc">
+      <UniqueIdentifier>{45AAE052-C5B4-3806-8933-606C914005E1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\ExecCalc\ExecCalc_Damage.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\ExecCalc</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\ModMagCalc">
+      <UniqueIdentifier>{07CB3620-4FAE-3564-9604-7B08CD93389D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\ModMagCalc\MMC_MaxHealth.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\ModMagCalc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\ModMagCalc\MMC_MaxMana.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\ModMagCalc</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AbilitySystem\Passive">
+      <UniqueIdentifier>{60A7501F-6262-3230-850F-F63C1D2DAE44}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AbilitySystem\Passive\PassiveNiagaraComponent.cpp">
+      <Filter>Source\Aura\Private\AbilitySystem\Passive</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Actor">
+      <UniqueIdentifier>{051A7246-5551-3D03-BC41-3B84493932DF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\AuraEffectActor.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\AuraEnemySpawnPoint.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\AuraEnemySpawnVolume.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\AuraFireBall.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\AuraProjectile.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\MagicCircle.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Actor\PointCollection.cpp">
+      <Filter>Source\Aura\Private\Actor</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\AI">
+      <UniqueIdentifier>{F8F1ABC1-CC51-3FC3-9A9D-250AB535F8BA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\AI\AuraAIController.cpp">
+      <Filter>Source\Aura\Private\AI</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Charactor">
+      <UniqueIdentifier>{D3C2B1D1-7320-31B4-9C6D-9FBB1718B86D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Charactor\AuraCharacter.cpp">
+      <Filter>Source\Aura\Private\Charactor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Charactor\AuraCharacterBase.cpp">
+      <Filter>Source\Aura\Private\Charactor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Charactor\AuraEnemy.cpp">
+      <Filter>Source\Aura\Private\Charactor</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\CheckPoint">
+      <UniqueIdentifier>{598BA3A4-FBEC-3BB3-9780-E34A6B5F9FEA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\CheckPoint\CheckPoint.cpp">
+      <Filter>Source\Aura\Private\CheckPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\CheckPoint\MapEntrance.cpp">
+      <Filter>Source\Aura\Private\CheckPoint</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Game">
+      <UniqueIdentifier>{08D199A1-70C2-3BEB-A332-B90A816A4CF5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Game\AuraGameInstance.cpp">
+      <Filter>Source\Aura\Private\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Game\AuraGameModeBase.cpp">
+      <Filter>Source\Aura\Private\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Game\LoadScreenSaveGame.cpp">
+      <Filter>Source\Aura\Private\Game</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Input">
+      <UniqueIdentifier>{C3AD8B08-3AA0-3E95-A897-C6703F5DA59C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Input\AuraInputComponent.cpp">
+      <Filter>Source\Aura\Private\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Input\AuraInputConfig.cpp">
+      <Filter>Source\Aura\Private\Input</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Interaction">
+      <UniqueIdentifier>{8600DADF-1C2F-3B4E-851E-5CF3B1B94879}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Interaction\CombatInterface.cpp">
+      <Filter>Source\Aura\Private\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Interaction\EnemyInterface.cpp">
+      <Filter>Source\Aura\Private\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Interaction\HighLightInterface.cpp">
+      <Filter>Source\Aura\Private\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Interaction\PlayerInterface.cpp">
+      <Filter>Source\Aura\Private\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Interaction\SaveInterface.cpp">
+      <Filter>Source\Aura\Private\Interaction</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\Player">
+      <UniqueIdentifier>{0384C61C-70FC-34C5-AA42-3FFE81EA736E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\Player\AuraPlayerController.cpp">
+      <Filter>Source\Aura\Private\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\Player\AuraPlayerState.cpp">
+      <Filter>Source\Aura\Private\Player</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\UI">
+      <UniqueIdentifier>{F9372D0D-4A97-3565-B84C-896EF7901031}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Aura\Private\UI\HUD">
+      <UniqueIdentifier>{095051DB-6234-3470-8A21-12B7360D4FBB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\HUD\AuraHUD.cpp">
+      <Filter>Source\Aura\Private\UI\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\HUD\LoadScreenHUD.cpp">
+      <Filter>Source\Aura\Private\UI\HUD</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\UI\ViewModel">
+      <UniqueIdentifier>{91D74513-F5A5-32BF-B098-A804CEB03E0B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\ViewModel\MVVM_LoadScreen.cpp">
+      <Filter>Source\Aura\Private\UI\ViewModel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\ViewModel\MVVM_LoadSlot.cpp">
+      <Filter>Source\Aura\Private\UI\ViewModel</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\UI\Widget">
+      <UniqueIdentifier>{24B7270D-1495-3C1D-8624-24B5BD522F15}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\Widget\AuraUserWidget.cpp">
+      <Filter>Source\Aura\Private\UI\Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\Widget\DamageTextComponent.cpp">
+      <Filter>Source\Aura\Private\UI\Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\Widget\LoadScreenWidget.cpp">
+      <Filter>Source\Aura\Private\UI\Widget</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Private\UI\WidgetController">
+      <UniqueIdentifier>{D768110E-7A16-3E45-95C4-8523946E0A11}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\WidgetController\AttributeMenuWidgetController.cpp">
+      <Filter>Source\Aura\Private\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\WidgetController\AuraWidgetController.cpp">
+      <Filter>Source\Aura\Private\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\WidgetController\OverlayWidgetController.cpp">
+      <Filter>Source\Aura\Private\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Private\UI\WidgetController\SpellMenuWidgetController.cpp">
+      <Filter>Source\Aura\Private\UI\WidgetController</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public">
+      <UniqueIdentifier>{812D085E-218E-32A1-B6D9-A817B3D0072A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AuraAbilityTypes.h">
+      <Filter>Source\Aura\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AuraAssetManager.h">
+      <Filter>Source\Aura\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AuraGameplayTags.h">
+      <Filter>Source\Aura\Public</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem">
+      <UniqueIdentifier>{E77883A5-D48A-34F9-8FEA-EA980135BDF7}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\AuraAbilitySystemComponent.h">
+      <Filter>Source\Aura\Public\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\AuraAbilitySystemGlobals.h">
+      <Filter>Source\Aura\Public\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\AuraAbilitySystemLibrary.h">
+      <Filter>Source\Aura\Public\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\AuraAttributeSet.h">
+      <Filter>Source\Aura\Public\AbilitySystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\TargetDataUnderMouse.h">
+      <Filter>Source\Aura\Public\AbilitySystem</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\Ability">
+      <UniqueIdentifier>{44F5DB5D-19C9-36E9-8B29-EEA2806E4883}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\ArcaneShards.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraBeamSpell.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraDamageGameplayAbility.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraFireBlast.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraFireBolt.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraGameplayAbility.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraMeleeAttack.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraPassiveAbility.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraProjectileSpell.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\AuraSummonAbility.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Ability\Electrocute.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Ability</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\AsyncTasks">
+      <UniqueIdentifier>{D25FED82-344C-32DE-A6DB-98947255CEC5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\AsyncTasks\WaitCooldownChange.h">
+      <Filter>Source\Aura\Public\AbilitySystem\AsyncTasks</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\Data">
+      <UniqueIdentifier>{FF426A13-05E2-3736-B7C4-5F4B5E95E426}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Data\AbilityInfo.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Data\AttributeInfo.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Data\CharacterClassInfo.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Data\LevelUpInfo.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Data\LootTiers.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Data</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\Debuff">
+      <UniqueIdentifier>{DDFD31D9-A785-3FCF-BAC5-DDBA94BD437C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Debuff\DebuffNiagaraSystemComponent.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Debuff</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\ExecCalc">
+      <UniqueIdentifier>{CBE49B44-EA0F-3207-9F2E-7669B93049DD}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\ExecCalc\ExecCalc_Damage.h">
+      <Filter>Source\Aura\Public\AbilitySystem\ExecCalc</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\ModMagCalc">
+      <UniqueIdentifier>{8949CBB1-5558-3254-991D-8D941786DDCB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\ModMagCalc\MMC_MaxHealth.h">
+      <Filter>Source\Aura\Public\AbilitySystem\ModMagCalc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\ModMagCalc\MMC_MaxMana.h">
+      <Filter>Source\Aura\Public\AbilitySystem\ModMagCalc</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AbilitySystem\Passive">
+      <UniqueIdentifier>{0460C5AF-23DD-351B-A415-64993244A12B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AbilitySystem\Passive\PassiveNiagaraComponent.h">
+      <Filter>Source\Aura\Public\AbilitySystem\Passive</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Actor">
+      <UniqueIdentifier>{FB1C9C32-0E54-3D43-B3D9-FD86BB6EBCF1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\AuraEffectActor.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\AuraEnemySpawnPoint.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\AuraEnemySpawnVolume.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\AuraFireBall.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\AuraProjectile.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\MagicCircle.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Actor\PointCollection.h">
+      <Filter>Source\Aura\Public\Actor</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\AI">
+      <UniqueIdentifier>{E396299D-B63E-3AFD-B1BD-92175877A8E0}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\AI\AuraAIController.h">
+      <Filter>Source\Aura\Public\AI</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Charactor">
+      <UniqueIdentifier>{04DBE9F8-7714-36CD-8FCD-E96E2DB5555F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Charactor\AuraCharacter.h">
+      <Filter>Source\Aura\Public\Charactor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Charactor\AuraCharacterBase.h">
+      <Filter>Source\Aura\Public\Charactor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Charactor\AuraEnemy.h">
+      <Filter>Source\Aura\Public\Charactor</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\CheckPoint">
+      <UniqueIdentifier>{B790ECFA-6B8A-3013-BFA4-3D0E5862D248}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\CheckPoint\CheckPoint.h">
+      <Filter>Source\Aura\Public\CheckPoint</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\CheckPoint\MapEntrance.h">
+      <Filter>Source\Aura\Public\CheckPoint</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Game">
+      <UniqueIdentifier>{DCB2C027-DDED-3CDF-90B1-320D9F1C597B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Game\AuraGameInstance.h">
+      <Filter>Source\Aura\Public\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Game\AuraGameModeBase.h">
+      <Filter>Source\Aura\Public\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Game\LoadScreenSaveGame.h">
+      <Filter>Source\Aura\Public\Game</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Input">
+      <UniqueIdentifier>{990A1480-E998-3054-91AE-4C9BB6814F97}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Input\AuraInputComponent.h">
+      <Filter>Source\Aura\Public\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Input\AuraInputConfig.h">
+      <Filter>Source\Aura\Public\Input</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Interaction">
+      <UniqueIdentifier>{AC69F4E0-FE2C-3C00-9744-FF5ECD46407C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Interaction\CombatInterface.h">
+      <Filter>Source\Aura\Public\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Interaction\EnemyInterface.h">
+      <Filter>Source\Aura\Public\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Interaction\HighLightInterface.h">
+      <Filter>Source\Aura\Public\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Interaction\PlayerInterface.h">
+      <Filter>Source\Aura\Public\Interaction</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Interaction\SaveInterface.h">
+      <Filter>Source\Aura\Public\Interaction</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\Player">
+      <UniqueIdentifier>{92C9D14F-9ACD-3BE9-BD79-820E68D968CD}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\Player\AuraPlayerController.h">
+      <Filter>Source\Aura\Public\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\Player\AuraPlayerState.h">
+      <Filter>Source\Aura\Public\Player</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\UI">
+      <UniqueIdentifier>{8F425D6D-BDE7-3B81-8763-332C56914637}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Aura\Public\UI\HUD">
+      <UniqueIdentifier>{9E866B4B-78AE-3932-8E08-364DAD50A354}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\HUD\AuraHUD.h">
+      <Filter>Source\Aura\Public\UI\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\HUD\LoadScreenHUD.h">
+      <Filter>Source\Aura\Public\UI\HUD</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\UI\ViewModel">
+      <UniqueIdentifier>{84C5512E-4EDE-3864-87A7-11CDB529F0F0}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\ViewModel\MVVM_LoadScreen.h">
+      <Filter>Source\Aura\Public\UI\ViewModel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\ViewModel\MVVM_LoadSlot.h">
+      <Filter>Source\Aura\Public\UI\ViewModel</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\UI\Widget">
+      <UniqueIdentifier>{94ECFD0D-3C45-3C22-8F23-53F6B52E3FDE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\Widget\AuraUserWidget.h">
+      <Filter>Source\Aura\Public\UI\Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\Widget\DamageTextComponent.h">
+      <Filter>Source\Aura\Public\UI\Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\Widget\LoadScreenWidget.h">
+      <Filter>Source\Aura\Public\UI\Widget</Filter>
+    </ClCompile>
+    <Filter Include="Source\Aura\Public\UI\WidgetController">
+      <UniqueIdentifier>{3BCD7258-E95C-3A59-ACAC-9F88D343DD76}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\WidgetController\AttributeMenuWidgetController.h">
+      <Filter>Source\Aura\Public\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\WidgetController\AuraWidgetController.h">
+      <Filter>Source\Aura\Public\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\WidgetController\OverlayWidgetController.h">
+      <Filter>Source\Aura\Public\UI\WidgetController</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Aura\Public\UI\WidgetController\SpellMenuWidgetController.h">
+      <Filter>Source\Aura\Public\UI\WidgetController</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\documents\\Unreal Projects\\AuraGAS\\Source\\Aura\\Aura.Build.cs",
+		"E:\\documents\\Unreal Projects\\AuraGAS\\Source\\Aura.Target.cs",
+		"E:\\documents\\Unreal Projects\\AuraGAS\\Source\\AuraEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
